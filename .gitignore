@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+/build
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# env files (keys never go in git)
+.env
+.env.*
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.vercel
+
+# project
+__pycache__/
+graphify-out/
+.claude/shots/
+.claude/preview.env
+.claude/backup*/
+.claude/settings.local.json

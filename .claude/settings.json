@@ -1,0 +1,24 @@
+{
+  "extraKnownMarketplaces": {
+    "ponytail":          { "source": { "source": "github", "repo": "DietrichGebert/ponytail" } },
+    "caveman":           { "source": { "source": "github", "repo": "JuliusBrussee/caveman" } },
+    "addy-agent-skills": { "source": { "source": "github", "repo": "addyosmani/agent-skills" } },
+    "impeccable":        { "source": { "source": "github", "repo": "pbakaus/impeccable" } }
+  },
+  "enabledPlugins": {
+    "ponytail@ponytail": true,
+    "caveman@caveman": true,
+    "agent-skills@addy-agent-skills": true,
+    "impeccable@impeccable": true,
+    "security-guidance@claude-plugins-official": true,
+    "session-report@claude-plugins-official": true,
+    "claude-md-management@claude-plugins-official": true,
+    "supabase@claude-plugins-official": false,
+
+    "frontend-design@claude-plugins-official": false,
+    "typescript-lsp@claude-plugins-official": false,
+    "context7@claude-plugins-official": false,
+    "claude-mem@thedotmack": false,
+    "claude-code-setup@claude-plugins-official": false
+  }
+}
