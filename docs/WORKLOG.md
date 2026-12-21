@@ -17,9 +17,10 @@ Status: in progress | awaiting user OK | shipped (<commit>)
 ---
 
 ## 2026-12-21 — Next.js app created
-Status: awaiting user OK
+Status: committed locally (c901d07), not pushed (no remote yet)
 ### Instructions from the user
 - "Restart and proceed": create the Next.js app.
+- OK to commit. Git author for this repo: Joshua Sarigumba <joshuajaysarigumba@gmail.com> (repo-only config).
 ### Decisions
 - `create-next-app@16.5.3` (same version as Swell Fitness), TypeScript, Tailwind, ESLint, App Router, no `src/`,
   `@/*` alias. Built in a scratch folder (it refuses a non-empty folder), then copied in; template README and
@@ -31,7 +32,7 @@ Status: awaiting user OK
 - Screenshots of `/` at 1440 and 390: no console errors, no overflow (the default starter page).
 - `graphify update .`: 101 nodes, 10 communities.
 ### Open items
-- Nothing committed yet. First commit when the user says OK.
+- GitHub repo + `testing` branch when the user wants to push.
 - Decide what the app is for, then `/impeccable` → PRODUCT.md + DESIGN.md before replacing the starter page.
 - Host + URL placeholders in `CLAUDE.md`.
 
