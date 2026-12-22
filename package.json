@@ -3,21 +3,28 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev -p 3001",
+    "predev": "node automation/copy-ort.mjs",
+    "dev": "next dev -p 3001 -H 127.0.0.1",
+    "prebuild": "node automation/copy-ort.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "companion": "electron electron/main.cjs"
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "mammoth": "^1.13.1",
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "unpdf": "^3.1.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "electron": "^45.8.2",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "tailwindcss": "4.3.3",

@@ -28,3 +28,10 @@ graphify-out/
 .claude/preview.env
 .claude/backup*/
 .claude/settings.local.json
+automation/llm-bench-answers*.md
+
+# local data (memory, meetings)
+data/
+
+# speech engine, copied from node_modules by automation/copy-ort.mjs
+/public/ort/

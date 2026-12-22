@@ -7,7 +7,7 @@ import { join } from 'node:path';
 
 const PAGES = ['/']; // add each new page's path here
 const [out = '.claude/shots', w = '1440', h = '900'] = process.argv.slice(2);
-const BASE = process.env.BASE || 'http://localhost:3001';
+const BASE = process.env.BASE || 'http://127.0.0.1:3001';
 const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const pages = process.env.ONLY ? [process.env.ONLY] : PAGES;
 mkdirSync(out, { recursive: true });

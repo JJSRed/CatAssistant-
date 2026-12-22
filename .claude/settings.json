@@ -20,5 +20,18 @@
     "context7@claude-plugins-official": false,
     "claude-mem@thedotmack": false,
     "claude-code-setup@claude-plugins-official": false
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/autosave.sh\" 2>/dev/null || true",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
   }
 }

@@ -15,6 +15,11 @@ graphify is not on the bash PATH: `"/c/Users/Joshua Sarigumba/AppData/Local/Prog
 ## Update workflow (every change, in order)
 
 Stack: Next.js 16.5.3 (App Router, TypeScript, Tailwind 4, Turbopack; Cache Components on). No Supabase.
+AI ("Swell"): local Ollama at `http://127.0.0.1:11434` (no paid API). Chat = `qwen3.5:4b`, meeting summaries = `gpt-oss:20b`.
+Speed test: `node automation/llm-bench.mjs <models...>`. Models live in `D:\Ollama\models`; iGPU on.
+Repo: https://github.com/JJSRed/CatAssistant- (private, remote `origin`).
+Desktop companion (Electron): `npm run companion` (starts the dev server itself). After `npm install`, run
+`node node_modules/electron/install.js`: npm 11 skips Electron's binary download.
 Dev server: `npm run dev` on **port 3001** (3000 belongs to the Swell Fitness dashboard). Deployed by <host, e.g. Vercel> from the `main`
 branch (`npm run build` → `.next`) at <URL>.
 **Branches: `main` = the live site. `testing` = test deploys and rollback. Never push without the user's OK;

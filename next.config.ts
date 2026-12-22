@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  devIndicators: false, // the badge would float on the desktop inside the companion window
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

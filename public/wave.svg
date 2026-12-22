@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400" role="img" aria-labelledby="wave-title">
+  <title id="wave-title">Swell, your happy wave assistant</title>
+  <!-- Drawn from the user's wave model (assets/wave-model-reference.png), coloured sky blue. -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9EBFC"/>
+      <stop offset="1" stop-color="#74C3EF"/>
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5BB6EA"/>
+      <stop offset="1" stop-color="#2F8ED0"/>
+    </linearGradient>
+    <radialGradient id="foam" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#E4F5FF"/>
+      <stop offset="1" stop-color="#A9DCF8"/>
+    </radialGradient>
+    <radialGradient id="bubble" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#9ED7F6"/>
+    </radialGradient>
+    <!-- one curling wave crest, curls to the right; mirror with scale(-1 1) -->
+    <g id="hook">
+      <path d="M0 34 C-2 2 22 -18 46 -12 C66 -6 70 18 56 28 C46 35 36 27 42 18" fill="none" stroke="#5DB5E8" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 34 C-2 2 22 -18 46 -12 C66 -6 70 18 56 28 C46 35 36 27 42 18" fill="none" stroke="#EAF7FF" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M6 20 C8 2 24 -8 42 -6" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <style>
+      .bob { animation: bob 3.2s ease-in-out infinite; transform-origin: 200px 360px; }
+      .arm { animation: wave 1.6s ease-in-out infinite; transform-origin: 298px 248px; transform-box: view-box; }
+      .blink { animation: blink 5s infinite; transform-origin: 200px 216px; transform-box: view-box; }
+      @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+      @keyframes wave { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-18deg); } }
+      @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(0.1); } }
+      @media (prefers-reduced-motion: reduce) { .bob, .arm, .blink { animation: none; } }
+    </style>
+  </defs>
+
+  <ellipse cx="200" cy="378" rx="150" ry="11" fill="#2F8ED0" opacity="0.18"/>
+
+  <g class="bob">
+    <!-- swirl base -->
+    <path d="M40 340 C30 300 70 282 110 300 C150 320 230 330 290 312 C330 300 362 300 366 332 C370 362 330 370 290 368 L80 368 C55 368 42 356 40 340 Z" fill="url(#deep)"/>
+    <path d="M352 336 A20 20 0 1 0 330 310 A12 12 0 1 1 342 324" fill="none" stroke="#E9F7FF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M52 340 A18 18 0 1 1 74 318 A10 10 0 1 0 62 330" fill="none" stroke="#E9F7FF" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- left arm -->
+    <path d="M98 270 C66 270 48 246 58 230 C68 216 90 230 106 246 Z" fill="#8CCFF2" stroke="#5DB5E8" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- body: a mound that flares into the base -->
+    <path d="M72 336 C92 318 92 268 102 222 C112 172 150 140 200 140 C250 140 288 172 298 222 C308 268 308 318 330 336 Z" fill="url(#body)"/>
+    <path d="M124 296 C168 314 236 314 280 294" fill="none" stroke="#5DB5E8" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M110 268 C114 286 126 298 144 304" fill="none" stroke="#5DB5E8" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+
+    <!-- curling crest: outer crests curl outwards, middle ones forward -->
+    <use href="#hook" xlink:href="#hook" transform="translate(116 184) scale(-0.8 0.8)"/>
+    <use href="#hook" xlink:href="#hook" transform="translate(150 150) scale(-1 1)"/>
+    <use href="#hook" xlink:href="#hook" transform="translate(190 120) scale(-1.05 1.05)"/>
+    <use href="#hook" xlink:href="#hook" transform="translate(206 118) scale(1.1)"/>
+    <use href="#hook" xlink:href="#hook" transform="translate(246 146) scale(1)"/>
+    <use href="#hook" xlink:href="#hook" transform="translate(282 182) scale(0.8)"/>
+
+    <!-- waving arm, in front of the crest -->
+    <path class="arm" d="M298 252 C330 244 352 214 346 192 C340 176 320 180 316 198 C312 214 304 228 292 238 Z" fill="#8CCFF2" stroke="#5DB5E8" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- face -->
+    <g class="blink">
+      <circle cx="165" cy="216" r="30" fill="#FFFFFF" stroke="#4FAEE3" stroke-width="3"/>
+      <circle cx="240" cy="216" r="30" fill="#FFFFFF" stroke="#4FAEE3" stroke-width="3"/>
+      <circle cx="168" cy="221" r="17" fill="#1B3A5C"/>
+      <circle cx="243" cy="221" r="17" fill="#1B3A5C"/>
+      <circle cx="161" cy="213" r="6" fill="#FFFFFF"/>
+      <circle cx="236" cy="213" r="6" fill="#FFFFFF"/>
+      <circle cx="173" cy="227" r="2.5" fill="#FFFFFF"/>
+      <circle cx="248" cy="227" r="2.5" fill="#FFFFFF"/>
+    </g>
+    <ellipse cx="134" cy="252" rx="12" ry="7" fill="#FF9FB8" opacity="0.55"/>
+    <ellipse cx="272" cy="252" rx="12" ry="7" fill="#FF9FB8" opacity="0.55"/>
+    <path d="M180 248 Q203 284 226 248 Z" fill="#1B3A5C" stroke="#1B3A5C" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M190 262 Q203 276 216 262 Q203 255 190 262 Z" fill="#FF8FAB"/>
+
+    <!-- bubbles -->
+    <g fill="url(#bubble)" stroke="#7CC6F0" stroke-width="2">
+      <circle cx="114" cy="304" r="9"/>
+      <circle cx="298" cy="296" r="11"/>
+      <circle cx="338" cy="252" r="7"/>
+      <circle cx="78" cy="282" r="6"/>
+      <circle cx="206" cy="306" r="7"/>
+      <circle cx="356" cy="208" r="6"/>
+      <circle cx="58" cy="236" r="5"/>
+    </g>
+  </g>
+</svg>
